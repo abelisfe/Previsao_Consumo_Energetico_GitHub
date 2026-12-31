@@ -1,0 +1,13 @@
+﻿Grupo,Modelo,N,MAE_Wh,RMSE_Wh,Erros_maiores_100_Wh_pct
+Todos os instantes,Baseline,2959,26.756,66.859,6.49
+Todos os instantes,Ridge,2959,27.657,60.062,5.64
+Todos os instantes,Random Forest,2959,38.331,65.114,9.5
+Consumo elevado (>= P90),Baseline,310,136.032,183.698,47.1
+Consumo elevado (>= P90),Ridge,310,121.863,167.534,43.87
+Consumo elevado (>= P90),Random Forest,310,99.304,141.054,37.42
+Subida repentina (>= 100 Wh),Baseline,105,237.524,262.7,94.29
+Subida repentina (>= 100 Wh),Ridge,105,241.295,265.362,93.33
+Subida repentina (>= 100 Wh),Random Forest,105,182.497,217.242,75.24
+Restantes (sem subida >= 100 Wh),Baseline,2854,19.001,45.779,3.26
+Restantes (sem subida >= 100 Wh),Ridge,2854,19.797,33.904,2.42
+Restantes (sem subida >= 100 Wh),Random Forest,2854,33.027,51.571,7.08

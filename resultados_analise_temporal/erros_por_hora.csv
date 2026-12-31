@@ -1,0 +1,73 @@
+﻿hora,Modelo,N,MAE_Wh
+0,Baseline,120,6.417
+0,Random Forest,120,5.833
+0,Ridge,120,8.538
+1,Baseline,120,7.333
+1,Random Forest,120,5.885
+1,Ridge,120,8.147
+2,Baseline,120,9.083
+2,Random Forest,120,6.553
+2,Ridge,120,9.645
+3,Baseline,120,7.000
+3,Random Forest,120,6.071
+3,Ridge,120,8.078
+4,Baseline,121,7.025
+4,Random Forest,121,7.126
+4,Ridge,121,8.044
+5,Baseline,126,16.825
+5,Random Forest,126,28.987
+5,Ridge,126,17.500
+6,Baseline,126,17.619
+6,Random Forest,126,40.315
+6,Ridge,126,17.536
+7,Baseline,126,38.810
+7,Random Forest,126,56.826
+7,Ridge,126,38.588
+8,Baseline,126,51.667
+8,Random Forest,126,57.771
+8,Ridge,126,43.607
+9,Baseline,126,49.762
+9,Random Forest,126,64.531
+9,Ridge,126,48.730
+10,Baseline,126,37.540
+10,Random Forest,126,44.890
+10,Ridge,126,37.724
+11,Baseline,126,46.032
+11,Random Forest,126,50.193
+11,Ridge,126,42.926
+12,Baseline,126,30.476
+12,Random Forest,126,45.232
+12,Ridge,126,32.439
+13,Baseline,126,30.000
+13,Random Forest,126,50.190
+13,Ridge,126,35.128
+14,Baseline,126,23.254
+14,Random Forest,126,43.545
+14,Ridge,126,28.599
+15,Baseline,126,17.619
+15,Random Forest,126,37.965
+15,Ridge,126,23.710
+16,Baseline,126,36.984
+16,Random Forest,126,60.019
+16,Ridge,126,42.286
+17,Baseline,126,82.778
+17,Random Forest,126,89.870
+17,Ridge,126,73.592
+18,Baseline,120,40.250
+18,Random Forest,120,73.996
+18,Ridge,120,39.396
+19,Baseline,120,15.167
+19,Random Forest,120,47.876
+19,Ridge,120,20.962
+20,Baseline,120,28.167
+20,Random Forest,120,44.616
+20,Ridge,120,27.804
+21,Baseline,120,14.417
+21,Random Forest,120,22.077
+21,Ridge,120,19.860
+22,Baseline,120,8.917
+22,Random Forest,120,12.159
+22,Ridge,120,12.563
+23,Baseline,120,12.583
+23,Random Forest,120,9.087
+23,Ridge,120,12.390

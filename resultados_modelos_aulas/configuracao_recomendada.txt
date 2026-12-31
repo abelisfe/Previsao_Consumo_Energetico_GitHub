@@ -1,0 +1,4 @@
+Modelo com menor RMSE medio na validacao: Random Forest ajustado
+Selecionado apenas com os primeiros 85% dos dados.
+O teste historico foi inspecionado previamente e nao e totalmente independente.
+O SVR usa menos exemplos de treino por limite computacional.

@@ -1,0 +1,5 @@
+﻿Modelo,Atributos,MAE_Wh,RMSE_Wh,R2
+Random Forest ajustado,Originais + novos,31.0997,64.0379,0.5766
+Random Forest ajustado,Originais,31.7459,64.9019,0.5653
+Ridge alpha=10,Originais + novos,30.8202,64.8749,0.5666
+Ridge alpha=10,Originais,31.4364,65.4956,0.5583

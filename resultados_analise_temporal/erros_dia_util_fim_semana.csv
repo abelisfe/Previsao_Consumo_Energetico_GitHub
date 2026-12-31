@@ -1,0 +1,7 @@
+﻿periodo,Modelo,N,MAE_Wh
+Dia util,Baseline,2124,24.548
+Dia util,Random Forest,2124,35.959
+Dia util,Ridge,2124,25.881
+Fim de semana,Baseline,835,32.371
+Fim de semana,Random Forest,835,44.366
+Fim de semana,Ridge,835,32.175

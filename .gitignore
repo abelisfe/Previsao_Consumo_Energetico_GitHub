@@ -1,0 +1,25 @@
+# Python e ambientes locais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE e sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporários, logs e backups
+*.log
+*.tmp
+*.bak
+~$*
+*.swp
+*.swo
+
+# Não ignorar os CSV/PNG de resultados: constituem evidência do projeto

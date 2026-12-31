@@ -1,0 +1,4 @@
+Configuracao escolhida por validacao temporal nos primeiros 85% dos dados.
+Os ultimos 15% foram previamente analisados no projeto.
+Os resultados aqui guardados sao exploratorios, NAO teste independente.
+Dataset: UCI Appliances Energy Prediction. Horizonte: 10 minutos.

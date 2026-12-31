@@ -1,0 +1,4 @@
+﻿Modelo,MAE_Wh,RMSE_Wh,R2
+Baseline,26.143,66.442,0.4814
+Ridge,27.071,59.716,0.5811
+Random Forest,34.902,67.636,0.4626

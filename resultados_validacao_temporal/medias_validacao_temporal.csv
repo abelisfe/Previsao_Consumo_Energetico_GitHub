@@ -1,0 +1,6 @@
+﻿Modelo,MAE_Wh,RMSE_Wh,R2
+RF ajustado (folha=10),31.7404,64.8872,0.5656
+Ridge alpha=100,31.6101,65.3073,0.5610
+Ridge alpha=10,31.4364,65.4952,0.5583
+RF original (folha=3),39.2067,71.0253,0.4784
+Baseline,29.2180,71.2431,0.4781

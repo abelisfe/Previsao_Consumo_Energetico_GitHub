@@ -1,0 +1,10 @@
+﻿Modelo,MAE_Wh,RMSE_Wh,R2
+Random Forest ajustado,31.7459,64.9019,0.5653
+Ridge alpha=10,31.4364,65.4956,0.5583
+Regressao Linear,31.5252,65.5948,0.5569
+Arvore de Decisao,33.2404,71.2287,0.4773
+Baseline,29.2180,71.2431,0.4781
+Random Forest original,39.4244,71.2494,0.4751
+KNN k=15 (uniforme),38.9370,76.1322,0.4033
+SVR RBF C=10,40.4700,78.7903,0.3632
+KNN k=5 (distancia),42.3678,79.7545,0.3430

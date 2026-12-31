@@ -1,0 +1,13 @@
+﻿Janela,Modelo,Atributos,N_treino,N_validacao,MAE_Wh,RMSE_Wh,R2
+1,Random Forest ajustado,Originais,4192,4190,34.9352,68.9679,0.4946
+1,Random Forest ajustado,Originais + novos,4192,4190,34.2958,68.3184,0.5040
+1,Ridge alpha=10,Originais,4192,4190,36.2949,68.4667,0.5019
+1,Ridge alpha=10,Originais + novos,4192,4190,35.2561,67.9106,0.5099
+2,Random Forest ajustado,Originais,8382,4190,29.3813,64.2797,0.6103
+2,Random Forest ajustado,Originais + novos,8382,4190,28.7861,63.1290,0.6241
+2,Ridge alpha=10,Originais,8382,4190,30.4136,66.3245,0.5851
+2,Ridge alpha=10,Originais + novos,8382,4190,29.9217,65.4760,0.5957
+3,Random Forest ajustado,Originais,12572,4190,30.9212,61.4580,0.5912
+3,Random Forest ajustado,Originais + novos,12572,4190,30.2171,60.6664,0.6016
+3,Ridge alpha=10,Originais,12572,4190,27.6008,61.6955,0.5880
+3,Ridge alpha=10,Originais + novos,12572,4190,27.2829,61.2381,0.5941
